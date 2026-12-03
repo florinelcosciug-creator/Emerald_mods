@@ -1,0 +1,22 @@
+{
+  "server_ip": "127.0.0.1",
+  "server_port": 7777,
+  "mods": [
+    {
+      "name": "premier.dff",
+      "url": "https://githubusercontent.com"
+    },
+    {
+      "name": "premier.txd",
+      "url": "https://githubusercontent.com"
+    },
+    {
+      "name": "sultan.dff",
+      "url": "https://githubusercontent.com"
+    },
+    {
+      "name": "sultan.txd",
+      "url": "https://githubusercontent.com"
+    }
+  ]
+}
